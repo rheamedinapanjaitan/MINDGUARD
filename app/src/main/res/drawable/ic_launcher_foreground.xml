@@ -1,0 +1,72 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Left Antenna Line -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M 42,42 L 32,23" />
+        
+    <!-- Left Antenna Tip (Yellow Orb) -->
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M 32,23 m -5.5,0 a 5.5,5.5 0 1,1 11,0 a 5.5,5.5 0 1,1 -11,0" />
+
+    <!-- Right Antenna Line -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M 66,42 L 76,23" />
+        
+    <!-- Right Antenna Tip (Yellow Orb) -->
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M 76,23 m -5.5,0 a 5.5,5.5 0 1,1 11,0 a 5.5,5.5 0 1,1 -11,0" />
+
+    <!-- Alien Head Body -->
+    <path
+        android:fillColor="#81C784"
+        android:pathData="M 54,32 C 34,32 24,45 24,62 C 24,76 37,85 54,85 C 71,85 84,76 84,62 C 84,45 74,32 54,32 Z" />
+
+    <!-- Rosy Cheeks -->
+    <path
+        android:fillColor="#FDA4AF"
+        android:fillAlpha="0.8"
+        android:pathData="M 33,66 m -4,0 a 4,4 0 1,1 8,0 a 4,4 0 1,1 -8,0" />
+    <path
+        android:fillColor="#FDA4AF"
+        android:fillAlpha="0.8"
+        android:pathData="M 75,66 m -4,0 a 4,4 0 1,1 8,0 a 4,4 0 1,1 -8,0" />
+
+    <!-- Left Eye Outer -->
+    <path
+        android:fillColor="#1E293B"
+        android:pathData="M 42,56 m -6,0 a 6,6 0 1,1 12,0 a 6,6 0 1,1 -12,0" />
+        
+    <!-- Left Eye Highlights -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 40,54 m -2.2,0 a 2.2,2.2 0 1,1 4.4,0 a 2.2,2.2 0 1,1 -4.4,0" />
+
+    <!-- Right Eye Outer -->
+    <path
+        android:fillColor="#1E293B"
+        android:pathData="M 66,56 m -6,0 a 6,6 0 1,1 12,0 a 6,6 0 1,1 -12,0" />
+        
+    <!-- Right Eye Highlights -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 64,54 m -2.2,0 a 2.2,2.2 0 1,1 4.4,0 a 2.2,2.2 0 1,1 -4.4,0" />
+
+    <!-- Mouth Smile -->
+    <path
+        android:strokeColor="#1E293B"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M 50,70 Q 54,75 58,70" />
+</vector>

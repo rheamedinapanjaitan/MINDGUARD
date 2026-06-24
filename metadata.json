@@ -1,0 +1,6 @@
+{
+  "name": "MindGuard",
+  "description": "Gamifikasi kesehatan digital siswa untuk mengurangi screen time berlebihan dan membangun kebiasaan digital sehat bersama maskot Nori si alien imut.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
